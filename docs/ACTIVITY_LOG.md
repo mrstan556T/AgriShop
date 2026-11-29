@@ -445,3 +445,4 @@
 - Gold milestone entry #340
 - Gold milestone entry #341
 - Gold milestone entry #342
+- Gold milestone entry #343
