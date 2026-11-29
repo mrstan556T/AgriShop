@@ -575,3 +575,4 @@
 - Gold milestone entry #470
 - Gold milestone entry #471
 - Gold milestone entry #472
+- Gold milestone entry #473
