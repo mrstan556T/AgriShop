@@ -775,3 +775,4 @@
 - Gold milestone entry #670
 - Gold milestone entry #671
 - Gold milestone entry #672
+- Gold milestone entry #673
