@@ -11,3 +11,6 @@ Java EE (EJB + WAR) e-commerce application for agricultural products.
 ## Documentation
 See the docs/ directory for architecture, entities, DTOs, orders, inventory, security, and build guides.
 
+
+## Contributors
+- @mrstan556T & @tan050506`n
