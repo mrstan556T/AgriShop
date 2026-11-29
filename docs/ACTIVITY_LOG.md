@@ -498,3 +498,4 @@
 - Gold milestone entry #393
 - Gold milestone entry #394
 - Gold milestone entry #395
+- Gold milestone entry #396
