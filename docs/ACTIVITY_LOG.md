@@ -402,3 +402,4 @@
 - Gold milestone entry #297
 - Gold milestone entry #298
 - Gold milestone entry #299
+- Gold milestone entry #300
