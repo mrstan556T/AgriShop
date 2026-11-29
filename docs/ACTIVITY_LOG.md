@@ -976,3 +976,4 @@
 - Gold milestone entry #871
 - Gold milestone entry #872
 - Gold milestone entry #873
+- Gold milestone entry #874
