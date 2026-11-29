@@ -709,3 +709,4 @@
 - Gold milestone entry #604
 - Gold milestone entry #605
 - Gold milestone entry #606
+- Gold milestone entry #607
