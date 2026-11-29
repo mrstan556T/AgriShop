@@ -710,3 +710,4 @@
 - Gold milestone entry #605
 - Gold milestone entry #606
 - Gold milestone entry #607
+- Gold milestone entry #608
