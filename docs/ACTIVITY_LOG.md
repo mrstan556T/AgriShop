@@ -448,3 +448,4 @@
 - Gold milestone entry #343
 - Gold milestone entry #344
 - Gold milestone entry #345
+- Gold milestone entry #346
