@@ -108,3 +108,4 @@
 - Gold milestone entry #3
 - Gold milestone entry #4
 - Gold milestone entry #5
+- Gold milestone entry #6
