@@ -999,3 +999,4 @@
 - Gold milestone entry #894
 - Gold milestone entry #895
 - Pair co-author squash verification
+- Pair co-author rebase verification
