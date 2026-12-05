@@ -1004,3 +1004,4 @@
 - Reverse pair test 1 (squash, baatrum email)
 - Reverse pair test 2 (merge, baatrum email)
 - Reverse pair test 3 (squash, noreply)
+- Reverse pair test 4 (dual author commits)
