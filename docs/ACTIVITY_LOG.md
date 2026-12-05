@@ -1000,3 +1000,4 @@
 - Gold milestone entry #895
 - Pair co-author squash verification
 - Pair co-author rebase verification
+- Pair co-author verified email verification
