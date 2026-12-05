@@ -1002,3 +1002,4 @@
 - Pair co-author rebase verification
 - Pair co-author verified email verification
 - Reverse pair test 1 (squash, baatrum email)
+- Reverse pair test 2 (merge, baatrum email)
