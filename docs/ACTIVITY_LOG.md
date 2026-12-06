@@ -1008,3 +1008,4 @@
 - Reverse pair test 4 (dual author commits) (mrstan556T follow-up)
 - Pair Gold milestone #1
 - Pair Gold milestone #2
+- Pair Gold milestone #3
