@@ -1006,3 +1006,4 @@
 - Reverse pair test 3 (squash, noreply)
 - Reverse pair test 4 (dual author commits)
 - Reverse pair test 4 (dual author commits) (mrstan556T follow-up)
+- Pair Gold milestone #1
