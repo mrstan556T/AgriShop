@@ -1040,3 +1040,4 @@
 - Pair Gold milestone #32
 - Pair Gold milestone #33
 - Pair Gold milestone #34
+- Pair Gold milestone #35
