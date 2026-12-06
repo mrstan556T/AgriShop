@@ -1011,3 +1011,4 @@
 - Pair Gold milestone #3
 - Pair Gold milestone #4
 - Pair Gold milestone #5
+- Pair Gold milestone #6
